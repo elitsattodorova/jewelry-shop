@@ -1,0 +1,50 @@
+{
+    "necklaces": [
+        {"name": "Emma Necklace", "price": 140, "material": "rosegold", "image": "images/Necklaces/Emma necklace.jpg", "description": "Rose gold necklace with dainty flower charm.", "rating": 5},
+        {"name": "Cathrine Necklace", "price": 120, "material": "silver", "image": "images/Necklaces/Cathrine necklace.jpg", "description": "Silver necklace with circle pendant.", "rating": 5},
+        {"name": "Nicole Necklace", "price": 200, "material": "gold", "image": "images/Necklaces/Nicole necklace.jpg", "description": "Gold necklace with gold flower pendant.", "rating": 5},
+        {"name": "Anna Necklace", "price": 180, "material": "gold", "image": "images/Necklaces/Anna necklace.jpg", "description": "Gold necklace with triangle decorations.", "rating": 5},
+        {"name": "Madison Necklace", "price": 180, "material": "gold", "image": "images/Necklaces/Madison necklace.jpg", "description": "Gold necklace with circle decorations.", "rating": 5},
+        {"name": "Love Necklace", "price": 100, "material": "silver", "image": "images/Necklaces/Love necklace.jpg", "description": "Silver necklace with big heart charms.", "rating": 4},
+        {"name": "Butterfly Necklace", "price": 210, "oldPrice": 250, "material": "gold", "image": "images/Necklaces/Butterfly necklace.jpg", "description": "Gold necklace with butterflies.", "rating": 4},
+        {"name": "Initial Necklace", "price": 130, "oldPrice": 160, "material": "gold", "image": "images/Necklaces/Initial necklace.jpg", "description": "Gold necklace with heart and customizable initial.", "rating": 4},
+        {"name": "Karina Necklace", "price": 155, "material": "gold", "image": "images/Necklaces/Karina necklace.jpg", "description": "Silver necklace with flower charm with blue crystals.", "rating": 4},
+        {"name": "Kelly Necklace", "price": 150, "material": "gold", "image": "images/Necklaces/Kelly necklace.jpg", "description": "Simple gold chain", "rating": 5},
+        {"name": "Isla Necklace", "price": 70, "oldPrice": 90, "material": "silver", "image": "images/Necklaces/Isla necklace.jpg", "description": "Simple silver chain.", "rating": 4}
+    ],
+    "bracelets": [
+        {"name": "Cove Bracelet", "price": 120, "oldPrice": 140, "material": "gold", "image": "images/Bracelets/Cove bracelet.jpg", "description": "Gold bracelet with knot detail.", "rating": 5},
+        {"name": "Elle Bracelet", "price": 170, "material": "gold", "image": "images/Bracelets/Elle bracelet.jpg", "description": "Dainty gold double bracelet.", "rating": 5},
+        {"name": "Amber Bracelet", "price": 140, "material": "gold", "image": "images/Bracelets/Amber bracelet.jpg", "description": "Gold bracelet with crystal beads.", "rating": 5},
+        {"name": "Elsie Bracelet", "price": 90, "oldPrice": 120, "material": "gold", "image": "images/Bracelets/Elsie bracelet.jpg", "description": "Gold bracelet with feather charm.", "rating": 4},
+        {"name": "Isabel Bracelet", "price": 90, "oldPrice": 120, "material": "gold", "image": "images/Bracelets/Isabel bracelet.jpg", "description": "Gold bracelet with clover charm.", "rating": 5},
+        {"name": "Jane Bracelet", "price": 170, "material": "silver", "image": "images/Bracelets/Jane bracelet.jpg", "description": "Dainty silver double bracelet.", "rating": 5},
+        {"name": "Lola Bracelet", "price": 150, "material": "gold", "image": "images/Bracelets/Lola bracelet.jpg", "description": "Elegant gold bracelet with circle charm.", "rating": 5},
+        {"name": "Maddy Bracelet", "price": 150, "material": "gold", "image": "images/Bracelets/Maddy bracelet.jpg", "description": "Gold bracelet with gold flower charm.", "rating": 5},
+        {"name": "Mia Bracelet", "price": 140, "material": "gold", "image": "images/Bracelets/Mia bracelet.jpg", "description": "Gold bracelet with crystals.", "rating": 5},
+        {"name": "Rose Bracelet", "price": 130, "material": "rosegold", "image": "images/Bracelets/Rose bracelet.jpg", "description": "Rose gold bracelet with dainty flower charm.", "rating": 5},
+        {"name": "Amelia Bracelet", "price": 90, "material": "silver", "image": "images/Bracelets/Amelia bracelet.jpg", "description": "Silver tennis bracelet.", "rating": 5},
+        {"name": "Kayla Bracelet", "price": 110, "material": "silver", "image": "images/Bracelets/Kayla bracelet.jpg", "description": "Silver hoop bracelet.", "rating": 5},
+        {"name": "Ocean Bracelet", "price": 90, "material": "silver", "image":"images/Bracelets/Ocean bracelet.jpg", "description": "Silver bracelet with crystals.", "rating": 5},
+        {"name": "Zara Bracelet", "price": 120, "material": "silver", "image": "images/Bracelets/Zara bracelet.jpg", "description": "Silver bracelet with drop charm.", "rating": 4}
+    ],
+    "rings": [
+        {"name": "Kaia Ring", "price": 100, "material": "gold", "image": "images/Rings/Kaia ring.jpg", "description": "Gold ring with small crystal.", "rating": 5},
+        {"name": "Kate Ring", "price": 100, "material": "rosegold", "image": "images/Rings/Kate ring.jpg", "description": "Rose gold ring with large crystal.", "rating": 5},
+        {"name": "Lily Ring", "price": 110, "material": "rosegold", "image": "images/Rings/Lily ring.jpg", "description": "Rose gold ring with stars.", "rating": 4},
+        {"name": "Iris Ring", "price": 60, "oldPrice": 80, "material": "silver", "image": "images/Rings/Iris ring.jpg", "description": "Silver ring with blue crystals.", "rating": 4},
+        {"name": "Kaeli Ring", "price": 110, "material": "silver", "image": "images/Rings/Kaeli ring.jpg", "description": "Silver ring with leaf details.", "rating": 5},
+        {"name": "Olivia Ring", "price": 90, "material": "silver", "image": "images/Rings/Olivia ring.jpg", "description": "Silver ring with large crystal.", "rating": 5},
+        {"name": "River Ring", "price": 70, "oldPrice": 80, "material": "silver", "image": "images/Rings/River ring.jpg", "description": "Silver ring with drop-shaped blue crystal.", "rating": 3},
+        {"name": "Star Ring", "price": 85, "material": "silver", "image": "images/Rings/Star ring.jpg", "description": "Silver ring with star charm.", "rating": 4}
+    ],
+    "earrings": [
+        {"name": "Sage Earrings", "price": 100, "material": "gold", "image": "images/Earrings/Sage earrings.jpg", "description": "Simple gold hoop earrings.", "rating": 5},
+        {"name": "Sunny Earrings", "price": 80, "material": "gold", "image": "images/Earrings/Sunny earrings.jpg", "description": "Gold drop earrings with crystals.", "rating": 5},
+        {"name": "Jade Earrings", "price": 50, "oldPrice": 60, "material": "rosegold", "image": "images/Earrings/Jade earrings.jpg", "description": "Rose gold hoop earrings with crystals.", "rating": 4},
+        {"name": "Poppy Earrings", "price": 30, "material": "rosegold", "image": "images/Earrings/Poppy earrings.jpg", "description": "Rose gold stud earrings with crystals.", "rating": 4},
+        {"name": "Dream Earrings", "price": 70, "material": "silver", "image": "images/Earrings/Dream earrings.jpg", "description": "Silver hoop earrings with crystals.", "rating": 5},
+        {"name": "Ivy Errings", "price": 40, "oldPrice": 50, "material": "silver", "image": "images/Earrings/Ivy earrings.jpg", "description": "Silver stud earrings with crystals.", "rating": 4},
+        {"name": "Navy Earrings", "price": 70, "material": "silver", "image": "images/Earrings/Navy earrings.jpg", "description": "Silver drop circle earrings with crystals.", "rating": 5}
+    ]
+}

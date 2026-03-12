@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>El Jewelry</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+
+<body>
+    <header class="header">
+        <div> <img src="/images/El Logo.png" class="logo" alt="Logo"></div>
+        <nav>
+            <ul>
+                <li><a href="#" class="active" data-category="necklaces">Necklaces</a></li>
+                <li><a href="#" data-category="bracelets">Bracelets</a></li>
+                <li><a href="#" data-category="rings">Rings</a></li>
+                <li><a href="#" data-category="earrings">Earrings</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="shop-layout">
+        <aside class="filters">
+            <h3 style="color: #ad757e">Filter products by material</h3>
+            <label><input type="checkbox" class="filter" value="gold">Gold</label>
+            <label><input type="checkbox" class="filter" value="silver">Silver</label>
+            <label><input type="checkbox" class="filter" value="rosegold">Rose Gold</label>
+        </aside>
+        <section class="products">
+            <div class="products-actions">
+                <div class="category">
+                    <h2 style="color: #ad757e">Necklaces</h2>
+                    <p>Elegant necklaces perfect for every day or a special occasion, ranging from subtle chains to bold, eye-catching pendants.</p>
+                </div>
+                <select id="sort">
+                    <option value="">Sort products</option>
+                    <option value="az">A - Z</option>
+                    <option value="za">Z - A</option>
+                    <option value="lowHigh">Low to High</option>
+                    <option value="highLow">High to Low</option>
+                </select>
+            </div>
+            <div class="products-grid" id="grid"></div>
+            <p id="productsCount"></p>
+            <button id="loadMore">Load More</button>
+        </section>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-links">
+            <a href="#" data-category="termsAndConditions">Terms & Conditions</a>
+            <a href="#" data-category="privacyPolicy">Privacy Policy</a>
+            <a href="#" data-category="contactUs">Contact Us</a>
+        </div>
+    </footer>
+    <script src="app.js"></script>
+</body>
+
+</html>
